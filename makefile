@@ -1,3 +1,4 @@
+CPPFLAGS += -I../assets/libnet/include
 LDLIBS += -lpcap
 
 all: pcap-test
